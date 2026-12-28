@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DriveSync Personal — Android Google Drive Folder Sync</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f8fc;
+      --card: #ffffff;
+      --text: #1b1f27;
+      --muted: #5b6474;
+      --accent: #1a73e8;
+      --border: #dfe4ee;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #11141a;
+        --card: #1a1f29;
+        --text: #eef2f8;
+        --muted: #9aa4b6;
+        --accent: #6ea8fe;
+        --border: #2a3240;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 720px;
+      margin: 48px auto;
+      padding: 0 20px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.9rem;
+    }
+    .subtitle {
+      margin: 0 0 24px;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+    h2 {
+      margin-top: 28px;
+      margin-bottom: 10px;
+      font-size: 1.2rem;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 0;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .links {
+      margin-top: 28px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <h1>DriveSync Personal</h1>
+      <p class="subtitle">
+        A private, lightweight Android utility that synchronizes selected local folders directly with your Google Drive.
+      </p>
+
+      <h2>What DriveSync Personal Does</h2>
+      <ul>
+        <li>Syncs selected Android folders with Google Drive using two-way, download-only, download-mirror, upload-only, or upload-mirror modes.</li>
+        <li>Uses incremental synchronization (Google Drive Changes API, size/timestamp checks, and MD5 checksums) to skip unedited files.</li>
+        <li>Supports multiple folder pairs, multiple Google accounts, <code>.gitignore</code>-style exclusion rules, conflict resolution policies, and scheduled daily or interval syncs.</li>
+        <li>Moves deleted files to Google Drive Trash and local <code>.drivesync_trash/</code> rather than permanently erasing them.</li>
+      </ul>
+
+      <h2>Direct, Private Architecture</h2>
+      <p>
+        DriveSync Personal operates exclusively on your Android device and communicates directly with Google Drive over HTTPS.
+        There are no developer-operated backend servers, no analytics, no advertising, and no third-party data collection.
+        OAuth session tokens are encrypted locally using Google Tink (AES-256-GCM) backed by the Android Keystore.
+      </p>
+
+      <nav class="links" aria-label="Legal and documentation links">
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Service</a>
+      </nav>
+    </section>
+  </main>
+</body>
+</html>
